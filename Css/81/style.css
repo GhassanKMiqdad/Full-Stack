@@ -1,0 +1,4 @@
+/* 81 - Not empty */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main > :not(.other) { color: teal; }
+p:empty { display: none; }

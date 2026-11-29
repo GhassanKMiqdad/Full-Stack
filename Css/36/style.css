@@ -1,0 +1,4 @@
+/* 36 - Before and after */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo::before { content: "★ "; }
+.demo::after { content: " ✓"; }

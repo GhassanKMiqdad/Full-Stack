@@ -1,0 +1,3 @@
+/* 29 - Opacity */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { background: teal; opacity: .5; }

@@ -1,0 +1,5 @@
+/* 50 - Flex grow shrink order */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { display: flex; }
+.demo { flex-grow: 1; }
+.demo:first-child { order: 2; flex-shrink: 0; }

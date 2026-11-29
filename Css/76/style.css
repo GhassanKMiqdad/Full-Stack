@@ -1,0 +1,3 @@
+/* 76 - Selectors one */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main > .demo { color: teal; }

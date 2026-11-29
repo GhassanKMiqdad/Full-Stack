@@ -1,0 +1,6 @@
+/* 59 - Grid template areas */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { display: grid; grid-template-areas: "a a" "b c"; }
+.demo:nth-child(1) { grid-area: a; }
+.demo:nth-child(2) { grid-area: b; }
+.other { grid-area: c; }

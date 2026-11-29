@@ -1,0 +1,4 @@
+/* 69 - 3D rotate */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { perspective: 500px; }
+.demo:hover { transform: rotateY(45deg); }

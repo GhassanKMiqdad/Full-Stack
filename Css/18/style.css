@@ -1,0 +1,3 @@
+/* 18 - Alignment direction */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { text-align: center; direction: rtl; }

@@ -1,0 +1,3 @@
+/* 28 - Calculation */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { width: calc(50% - 20px); background: #ddd; }

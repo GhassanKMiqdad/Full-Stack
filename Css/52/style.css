@@ -1,0 +1,4 @@
+/* 52 - Align self */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { display: flex; height: 150px; }
+.demo:first-child { align-self: flex-end; }

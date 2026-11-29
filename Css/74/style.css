@@ -1,0 +1,5 @@
+/* 74 - Animation direction fill play */
+body { font-family: Arial, sans-serif; padding: 20px; }
+@keyframes move { to { transform: translateX(60px); }
+} .demo { animation: move 2s 2 alternate both; }
+.demo:hover { animation-play-state: paused; }

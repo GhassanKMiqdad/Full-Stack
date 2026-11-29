@@ -1,0 +1,3 @@
+/* 11 - Display */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { display: inline-block; width: 150px; background: #ddd; }

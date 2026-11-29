@@ -1,0 +1,4 @@
+/* 34 - Pseudo classes */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo:hover { color: red; }
+input:focus { outline: 2px solid teal; }

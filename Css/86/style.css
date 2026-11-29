@@ -1,0 +1,5 @@
+/* 86 - Framework utilities */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { padding: 1rem; }
+.center { text-align: center; }
+.rounded { border-radius: 8px; }

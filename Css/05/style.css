@@ -1,0 +1,3 @@
+/* 05 - Background color image repeat */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { background: #dbeafe url(sample.svg) no-repeat; }

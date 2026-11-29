@@ -1,0 +1,4 @@
+/* 53 - Filters */
+body { font-family: Arial, sans-serif; padding: 20px; }
+img { filter: grayscale(100%); }
+img:hover { filter: none; }

@@ -1,0 +1,4 @@
+/* 22 - Inheritance */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { color: teal; border: 2px solid; }
+.demo { border: inherit; }

@@ -1,0 +1,4 @@
+/* 70 - Perspective translate */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { perspective: 400px; }
+.demo:hover { transform: translateZ(50px); }

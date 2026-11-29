@@ -1,0 +1,4 @@
+/* 77 - Selectors two */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo + .demo { color: orange; }
+.demo ~ .other { color: purple; }

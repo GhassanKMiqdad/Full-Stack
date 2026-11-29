@@ -1,0 +1,3 @@
+/* 12 - Visibility */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo:first-child { visibility: hidden; }

@@ -1,0 +1,4 @@
+/* 88 - Course review */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; }
+.demo { border-radius: 10px; box-shadow: 0 4px 12px #0002; padding: 1rem; }

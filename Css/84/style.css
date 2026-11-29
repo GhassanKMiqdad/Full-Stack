@@ -1,0 +1,5 @@
+/* 84 - Responsive breakpoints */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { display: grid; gap: 10px; }
+@media (min-width: 768px) { main { grid-template-columns: repeat(3, 1fr); }
+}

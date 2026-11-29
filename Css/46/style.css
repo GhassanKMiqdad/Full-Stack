@@ -1,0 +1,4 @@
+/* 46 - Flex direction wrap */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { display: flex; flex-flow: row wrap; }
+.demo { width: 60%; }

@@ -1,0 +1,2 @@
+# Alignment direction
+جرّب تغيير خصائص CSS ثم حدّث الصفحة.

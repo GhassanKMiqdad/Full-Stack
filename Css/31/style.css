@@ -1,0 +1,4 @@
+/* 31 - Z index */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { position: relative; z-index: 2; background: orange; }
+.other { position: relative; top: -20px; z-index: 1; background: teal; }

@@ -1,0 +1,4 @@
+/* 49 - Align content */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { display: flex; flex-wrap: wrap; align-content: space-between; height: 180px; }
+.demo { width: 60%; }

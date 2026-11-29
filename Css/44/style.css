@@ -1,0 +1,4 @@
+/* 44 - Variables */
+body { font-family: Arial, sans-serif; padding: 20px; }
+:root { --accent: teal; }
+.demo { color: var(--accent); }

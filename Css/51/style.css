@@ -1,0 +1,4 @@
+/* 51 - Flex basis shorthand */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { display: flex; }
+.demo { flex: 1 1 150px; }

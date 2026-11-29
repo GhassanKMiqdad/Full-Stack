@@ -1,0 +1,4 @@
+/* 40 - Box sizing */
+body { font-family: Arial, sans-serif; padding: 20px; }
+* { box-sizing: border-box; }
+.demo { width: 200px; padding: 20px; border: 5px solid; }

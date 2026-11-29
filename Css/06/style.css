@@ -1,0 +1,3 @@
+/* 06 - Background attachment position size */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { background: url(sample.svg) center / cover no-repeat; height: 180px; }

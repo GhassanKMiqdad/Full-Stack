@@ -1,0 +1,5 @@
+/* 35 - Pseudo elements first letter line selection */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo::first-letter { font-size: 2em; }
+.demo::first-line { color: teal; }
+::selection { background: gold; }

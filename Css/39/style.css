@@ -1,0 +1,3 @@
+/* 39 - Box shadow */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { padding: 20px; box-shadow: 0 5px 15px #0003; }

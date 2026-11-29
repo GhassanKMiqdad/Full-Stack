@@ -1,0 +1,3 @@
+/* 58 - Grid alignment */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { display: grid; grid-template-columns: repeat(2, 100px); justify-content: center; align-content: center; height: 200px; }

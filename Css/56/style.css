@@ -1,0 +1,3 @@
+/* 56 - Grid columns */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { display: grid; grid-template-columns: repeat(3, 1fr); }

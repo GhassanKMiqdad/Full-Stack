@@ -1,0 +1,4 @@
+/* 73 - Animation duration iteration */
+body { font-family: Arial, sans-serif; padding: 20px; }
+@keyframes slide { to { transform: translateX(60px); }
+} .demo { animation: slide 1s 3; }

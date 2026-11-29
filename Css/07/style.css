@@ -1,0 +1,3 @@
+/* 07 - Padding */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { padding: 20px 40px; background: #ddd; }

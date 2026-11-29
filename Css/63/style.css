@@ -1,0 +1,3 @@
+/* 63 - Scale */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo:hover { transform: scale(1.1); }

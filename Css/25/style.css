@@ -1,0 +1,3 @@
+/* 25 - Font style variant weight */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { font-style: italic; font-variant: small-caps; font-weight: bold; }

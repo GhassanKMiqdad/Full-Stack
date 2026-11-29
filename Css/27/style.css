@@ -1,0 +1,4 @@
+/* 27 - Float and clear */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { float: left; width: 40%; }
+.other { clear: both; }

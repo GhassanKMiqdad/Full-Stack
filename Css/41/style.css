@@ -1,0 +1,4 @@
+/* 41 - Transition */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { transition: background .4s, transform .4s; }
+.demo:hover { background: teal; transform: translateX(20px); }

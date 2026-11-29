@@ -1,0 +1,4 @@
+/* 72 - Animation keyframes */
+body { font-family: Arial, sans-serif; padding: 20px; }
+@keyframes pulse { 50% { opacity: .3; }
+} .demo { animation: pulse 2s infinite; }

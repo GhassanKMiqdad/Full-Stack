@@ -1,0 +1,4 @@
+/* 55 - Pointer events caret color */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { pointer-events: none; }
+input { caret-color: red; }

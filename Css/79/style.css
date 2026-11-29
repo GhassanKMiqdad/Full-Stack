@@ -1,0 +1,3 @@
+/* 79 - Nth child */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo:nth-child(2) { background: gold; }

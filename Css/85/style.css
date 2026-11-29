@@ -1,0 +1,4 @@
+/* 85 - Responsive practice */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { display: flex; flex-wrap: wrap; gap: 10px; }
+.demo { flex: 1 1 220px; }

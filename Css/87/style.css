@@ -1,0 +1,5 @@
+/* 87 - Global values */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { color: teal; }
+.demo { color: inherit; }
+.other { color: initial; }

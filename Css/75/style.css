@@ -1,0 +1,4 @@
+/* 75 - Animation practice */
+body { font-family: Arial, sans-serif; padding: 20px; }
+@keyframes spin { to { transform: rotate(360deg); }
+} .demo:first-child { width: 40px; height: 40px; font-size: 0; border: 5px solid #ddd; border-top-color: teal; border-radius: 50%; animation: spin 1s linear infinite; }

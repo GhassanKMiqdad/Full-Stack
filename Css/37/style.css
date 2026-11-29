@@ -1,0 +1,4 @@
+/* 37 - Pseudo elements practice */
+body { font-family: Arial, sans-serif; padding: 20px; }
+.demo { position: relative; padding-left: 20px; }
+.demo::before { content: ""; position: absolute; left: 0; width: 5px; height: 100%; background: teal; }

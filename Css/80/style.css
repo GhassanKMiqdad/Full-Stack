@@ -1,0 +1,4 @@
+/* 80 - First last of type */
+body { font-family: Arial, sans-serif; padding: 20px; }
+p:first-of-type { color: teal; }
+p:last-of-type { font-weight: bold; }

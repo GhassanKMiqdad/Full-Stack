@@ -1,0 +1,3 @@
+/* 45 - Flexbox introduction */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { display: flex; }

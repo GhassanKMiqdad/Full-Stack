@@ -1,0 +1,4 @@
+/* 30 - Position */
+body { font-family: Arial, sans-serif; padding: 20px; }
+main { position: relative; height: 150px; }
+.demo { position: absolute; top: 20px; right: 10px; }
