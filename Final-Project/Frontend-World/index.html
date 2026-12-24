@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>عالم الفرونت إند — Frontend World</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#top">
+          <span class="brand-mark">&lt;/&gt;</span>
+          <span>عالم الفرونت إند<small>FRONTEND WORLD</small></span>
+        </a>
+        <button id="menu" class="theme-btn" aria-controls="sections" aria-expanded="false">الأقسام</button>
+        <nav id="sections" class="links" aria-label="أقسام الموقع">
+          <a href="#layers">الأساسيات</a>
+          <a href="#lab">مختبر CSS</a>
+          <a href="#roadmap">خارطة الطريق</a>
+          <a href="#components">المكونات</a>
+          <a href="#quiz">التحدي</a>
+          <a href="#glossary">المصطلحات</a>
+        </nav>
+        <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل الوضع الليلي">
+          🌙 ليلي
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <div class="wrap hero">
+        <div class="hero-grid">
+          <div>
+            <span class="tag">تدريب فردي · غسان</span>
+            <h1>كيف بنيت<br /><span class="hl">بطاقة تفاعلية؟</span></h1>
+            <p class="lead">بدأت بحقل اسم وزر في HTML. غيّرت شكل الزر بـ CSS، وبعدين استخدمت JavaScript عشان أعدّ الضغطات. جرّب تكتب اسمك وتضغط على الزر.</p>
+            <div class="cta-row">
+              <a class="btn primary" href="#lab">صمّم بطاقتك</a>
+              <a class="btn" href="#roadmap">خارطة الطريق</a>
+            </div>
+            <p class="note">ملاحظة من تجربتي<br>لما بدّلت ترتيب اللغات، تغيّر سطر واحد في CSS. جرّب «بدّل التخطيط» وراقب قيمة <code>flex-direction</code>.</p>
+          </div>
+
+          <div class="browser" aria-label="معاينة تفاعلية">
+            <div class="browser-bar">
+              <span class="dot" style="background: var(--mint)"></span>
+              <span class="dot" style="background: var(--sky)"></span>
+              <span class="dot" style="background: var(--teal)"></span>
+              <span class="url">index.html</span>
+            </div>
+            <div class="browser-body">
+              <div class="demo-card" id="demoCard">
+                <label for="yourName">اكتب اسمك وراقب العنوان</label>
+                <input
+                  id="yourName"
+                  maxlength="28"
+                  placeholder="مثلاً غسان"
+                  autocomplete="off"
+                  dir="auto"
+                />
+                <h3 id="demoTitle">أهلاً فيك!</h3>
+                <p>جرّب تغيّر لون الزر أو ترتّب اللغات تحت بعض. شوف أي سطر تغيّر في كود CSS.</p>
+                <div class="demo-inner" id="demoInner">
+                  <span class="demo-chip">HTML</span>
+                  <span class="demo-chip">CSS</span>
+                  <span class="demo-chip">JavaScript</span>
+                </div>
+                <button class="demo-main-btn" id="demoBtn" type="button">جرّب تضغط هون</button>
+              </div>
+              <div class="demo-controls">
+                <span class="lbl">اللون:</span>
+                <button
+                  class="swatch"
+                  type="button"
+                  data-color="#82d6be"
+                  style="background: #82d6be"
+                  aria-label="نعناعي"
+                  aria-pressed="true"
+                ></button>
+                <button
+                  class="swatch"
+                  type="button"
+                  data-color="#105c56"
+                  style="background: #105c56"
+                  aria-label="بترولي"
+                  aria-pressed="false"
+                ></button>
+                <button
+                  class="swatch"
+                  type="button"
+                  data-color="#374e80"
+                  style="background: #374e80"
+                  aria-label="نيلي"
+                  aria-pressed="false"
+                ></button>
+                <button class="mini-btn" id="layoutBtn" type="button">بدّل التخطيط ⇄</button>
+              </div>
+            </div>
+            <div class="codebox" id="demoCode" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+
+      
+
+      <!-- LAYERS -->
+      <section id="layers">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>شو دور كل لغة؟</h2>
+            <p>جرّب تطفّي CSS وشوف شكل البطاقة. بعدها رجّعه وجرّب الزر مع JavaScript وبدونه.</p>
+          </div>
+          <div class="layers-grid">
+            <div class="reveal">
+              <button class="layer-btn" type="button" data-layer="html" aria-pressed="true">
+                <span class="layer-ic" style="background: var(--mint)">H</span>
+                <span
+                  ><b>HTML — الهيكل</b
+                  ><span
+                    >العظام: العناوين والنصوص والأزرار والصور. بدونه لا يوجد محتوى أصلاً.</span
+                  ></span
+                >
+                <span class="state">شغّالة</span>
+              </button>
+              <button class="layer-btn" type="button" data-layer="css" aria-pressed="true">
+                <span class="layer-ic" style="background: var(--blue)">C</span>
+                <span
+                  ><b>CSS — الشكل</b
+                  ><span>الملابس: الألوان والمسافات والزوايا والظلال والتخطيط.</span></span
+                >
+                <span class="state">شغّالة</span>
+              </button>
+              <button class="layer-btn" type="button" data-layer="js" aria-pressed="true">
+                <span class="layer-ic" style="background: #245869">JS</span>
+                <span
+                  ><b>JavaScript — الحركة</b
+                  ><span>العضلات: الضغط، العدّ، التبديل، وكل ما يستجيب ليدك.</span></span
+                >
+                <span class="state">شغّالة</span>
+              </button>
+            </div>
+            <div class="reveal">
+              <div class="stage">
+                <div class="profile styled" id="profileCard">
+                  <div class="avatar" id="avatarEl">س</div>
+                  <h3>سارة المطوّرة</h3>
+                  <p class="role">تبني واجهات ويب · فلسطين</p>
+                  <button class="follow" id="followBtn" type="button">تابعها</button>
+                  <p class="role" style="margin-top: 10px">
+                    المتابِعون: <b class="mono" id="followCount">128</b>
+                  </p>
+                </div>
+              </div>
+              <p class="stage-note" id="stageNote">
+                الأساسيات شغّالة: بطاقة كاملة الشكل وتستجيب للضغط. جرّب تطفئ واحدة.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- LAB -->
+      <section id="lab">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>مختبر CSS · صمّم بطاقتك</h2>
+            <p>
+              كل منزلق هنا يغيّر خاصية CSS حقيقية على البطاقة، والكود الجاهز للنسخ يتولّد تحتها لحظة
+              بلحظة.
+            </p>
+          </div>
+          <div class="exercise">
+            جرّب تخلي زوايا البطاقة مربّعة وتلغي الظل. <strong id="feedback" role="status"></strong>
+          </div>
+          <div class="identity">
+            <label>اسمك أو لقبك<input id="cardName" maxlength="32" placeholder="مثلاً غسان"></label>
+            <label>شو عم تتعلّم؟<input id="cardBio" maxlength="90" placeholder="مثلاً عم أتعلّم كيف أرتّب العناصر"></label>
+          </div>
+          <div class="lab-grid">
+            <div class="card reveal">
+              <div class="control">
+                <label for="inRadius"
+                  >استدارة الزوايا <span class="mono" dir="ltr">border-radius</span>
+                  <output id="oRadius">18px</output></label
+                >
+                <input type="range" id="inRadius" min="0" max="44" value="18" />
+              </div>
+              <div class="control">
+                <label for="inPad"
+                  >الحشوة الداخلية <span class="mono" dir="ltr">padding</span>
+                  <output id="oPad">24px</output></label
+                >
+                <input type="range" id="inPad" min="10" max="52" value="24" />
+              </div>
+              <div class="control">
+                <label for="inShadow"
+                  >حجم الظل <span class="mono" dir="ltr">box-shadow</span>
+                  <output id="oShadow">6px</output></label
+                >
+                <input type="range" id="inShadow" min="0" max="24" value="6" />
+              </div>
+              <div class="control">
+                <label for="inRotate"
+                  >ميلان البطاقة <span class="mono" dir="ltr">rotate</span>
+                  <output id="oRotate">0deg</output></label
+                >
+                <input type="range" id="inRotate" min="-6" max="6" value="0" />
+              </div>
+              <div class="control">
+                <label>لون الخلفية <span class="mono" dir="ltr">background</span></label>
+                <div class="seg" id="labColors">
+                  <button type="button" data-bg="#105c56" aria-pressed="true">#105c56</button>
+                  <button type="button" data-bg="#82d6be" aria-pressed="false">#82d6be</button>
+                  <button type="button" data-bg="#374e80" aria-pressed="false">#374e80</button>
+                  <button type="button" data-bg="#122f37" aria-pressed="false">#122f37</button>
+                </div>
+              </div>
+              <div class="control" style="margin-bottom: 0">
+                <label>محاذاة العناصر <span class="mono" dir="ltr">justify-content</span></label>
+                <div class="seg" id="labJustify">
+                  <button type="button" data-j="flex-start" aria-pressed="true">flex-start</button>
+                  <button type="button" data-j="center" aria-pressed="false">center</button>
+                  <button type="button" data-j="space-between" aria-pressed="false">
+                    space-between
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="reveal">
+              <div class="lab-stage">
+                <div id="labCard">
+                  <h3>بطاقة من صنعك</h3>
+                  <p>غيّر المسافة الداخلية وراقب المسافة بين النص وحواف البطاقة.</p>
+                  <div class="lab-pills" id="labPills">
+                    <span>HTML</span><span>CSS</span><span>JS</span>
+                  </div>
+                </div>
+              </div>
+              <div class="actions">
+                <button class="btn primary" id="saveCard">نزّل البطاقة HTML</button>
+                <button class="btn" id="resetStyle">استرجع التنسيق</button>
+              </div>
+              <div class="lab-code">
+                <div class="code-head">
+                  <span class="mono" dir="ltr">style.css</span>
+                  <button class="copy-btn" id="copyCss" type="button">انسخ الكود</button>
+                </div>
+                <div class="codebox" id="labCode"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ROADMAP -->
+      <section id="roadmap">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>خارطة الطريق: من الصفر لأول مشروع</h2>
+            <p>
+              ست مراحل بالترتيب. اضغط أي مرحلة لترى ماذا تتعلّم فيها بالزبط، وما المشروع الصغير الذي
+              يثبت أنك أتقنتها.
+            </p>
+          </div>
+          <div class="progress-box">
+            <label><input type="checkbox" id="completed" /> خلصت المرحلة المختارة</label>
+            <progress id="total"></progress>
+            <span id="count" role="status"></span>
+          </div>
+          <div class="road reveal" id="roadSteps"></div>
+          <div class="road-detail reveal">
+            <div class="card">
+              <h3 id="roadTitle"></h3>
+              <p id="roadDesc"></p>
+              <div class="chips" id="roadChips"></div>
+            </div>
+            <div class="project-box">
+              <h4>🛠 مشروع إثبات الإتقان</h4>
+              <p id="roadProject"></p>
+              <p style="margin-top: 12px"><b>الوقت التقريبي:</b> <span id="roadTime"></span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPONENTS -->
+      <section id="components">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>مكونات تراها في كل موقع</h2>
+            <p>
+              الواجهات لا تُبنى من الصفر كل مرة؛ تُركّب من مكونات صغيرة مثل هذه. كل واحدة هنا شغّالة
+              فعلاً، جرّبها.
+            </p>
+          </div>
+          <div class="comp-grid">
+            <div class="card comp reveal">
+              <h3>الأزرار</h3>
+              <p>الزر الأساسي للفعل الأهم، والثانوي لما دونه.</p>
+              <div class="demo">
+                <button
+                  class="btn primary"
+                  type="button"
+                  data-toast="هذا هو الفعل الأساسي في الصفحة"
+                >
+                  أساسي
+                </button>
+                <button class="btn" type="button" data-toast="فعل ثانوي: موجود لكنه لا يصرخ">
+                  ثانوي
+                </button>
+              </div>
+            </div>
+            <div class="card comp reveal">
+              <h3>مفتاح التبديل</h3>
+              <p>لخيارين فقط: شغّال أو مطفي، مثل الوضع الليلي.</p>
+              <div class="demo">
+                <label class="switch">
+                  <input type="checkbox" id="notifySwitch" aria-label="تفعيل الإشعارات" />
+                  <span class="track"></span>
+                </label>
+                <b id="notifyLabel">الإشعارات مطفية</b>
+              </div>
+            </div>
+            <div class="card comp reveal">
+              <h3>حقل إدخال ذكي</h3>
+              <p>يتحقق مما تكتبه أثناء الكتابة، لا بعد الإرسال.</p>
+              <div class="field">
+                <input
+                  type="email"
+                  id="emailInput"
+                  placeholder="name@example.com"
+                  dir="ltr"
+                  style="text-align: left"
+                />
+                <p class="hint" id="emailHint">اكتب بريداً إلكترونياً وشوف التحقق الفوري.</p>
+              </div>
+            </div>
+            <div class="card comp reveal">
+              <h3>شريط تقدّم</h3>
+              <p>يخبر المستخدم كم تبقّى، بدل تركه يخمّن.</p>
+              <div class="progress" aria-hidden="true"><i id="progBar"></i></div>
+              <div class="demo" style="margin-top: 14px">
+                <button class="mini-btn" type="button" id="progBtn">تقدّم خطوة</button>
+                <b class="mono" id="progPct">35%</b>
+              </div>
+            </div>
+            <div class="card comp reveal">
+              <h3>نافذة منبثقة</h3>
+              <p>للتأكيدات والقرارات التي لا تحتمل الخطأ.</p>
+              <div class="demo">
+                <button class="btn teal" type="button" id="openModal">افتح النافذة</button>
+              </div>
+            </div>
+            <div class="card comp reveal">
+              <h3>تنبيه صغير Toast</h3>
+              <p>رسالة قصيرة تؤكد أن الفعل تم، ثم تختفي وحدها.</p>
+              <div class="demo">
+                <button class="btn" type="button" data-toast="✓ تم الحفظ بنجاح — هذا هو الـ Toast">
+                  أظهر تنبيهاً
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUIZ + IDEA -->
+      <section id="quiz">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>تحدّي سريع + مولّد أفكار مشاريع</h2>
+            <p>
+              خمسة أسئلة تقيس فهمك للأساسيات، وبجانبها ماكينة تولّد لك فكرة مشروع تتدرّب عليها كلما
+              احتجت.
+            </p>
+          </div>
+          <div class="two-col">
+            <div class="card reveal" id="quizCard">
+              <div class="quiz-meta">
+                <span id="quizStep">السؤال ١ من ٥</span
+                ><span>النقاط: <b class="mono" id="quizScore">0</b></span>
+              </div>
+              <div class="quiz-bar"><i id="quizBar"></i></div>
+              <p class="quiz-q" id="quizQ"></p>
+              <div id="quizOpts"></div>
+              <div class="quiz-why" id="quizWhy" role="status"></div>
+              <button class="btn primary" type="button" id="quizNext" style="display: none">
+                السؤال التالي
+              </button>
+            </div>
+            <div class="card reveal">
+              <h3 style="font-size: 1.3rem; margin-bottom: 6px">فكرة لمشروعك</h3>
+              <p style="color: var(--muted); margin-bottom: 18px">
+                أفضل طريقة للتعلّم: مشروع صغير حقيقي. اسحب فكرة وابدأ بها اليوم.
+              </p>
+              <div class="slot">
+                <span>نوع</span><span>+</span><span>ميزة</span><span>+</span><span>لمسة</span>
+              </div>
+              <div class="idea-out" id="ideaOut">
+                <div><b>اضغط الزر لتوليد أول فكرة</b><span>كل سحبة تركيبة جديدة</span></div>
+              </div>
+              <button
+                class="btn primary"
+                type="button"
+                id="ideaBtn"
+                style="width: 100%; justify-content: center"
+              >
+                ولّد فكرة مشروع 🎲
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GLOSSARY -->
+      <section id="glossary">
+        <div class="wrap">
+          <div class="sec-head reveal">
+            <h2>قاموس المصطلحات بلا تعقيد</h2>
+            <p>
+              الكلمات التي ستسمعها في كل شرح ودورة، مشروحة بجملة واحدة يفهمها أي مبتدئ. ابحث فيها.
+            </p>
+          </div>
+          <div class="search-row reveal">
+            <input
+              type="search"
+              id="glossSearch"
+              placeholder="ابحث: flex، responsive، متغير…"
+              aria-label="ابحث في المصطلحات"
+            />
+          </div>
+          <div id="categories" class="seg" role="group" aria-label="تصنيف المصطلحات">
+            <button type="button" aria-pressed="true">الكل</button
+            ><button type="button" aria-pressed="false">الأساسيات</button
+            ><button type="button" aria-pressed="false">التصميم</button
+            ><button type="button" aria-pressed="false">البرمجة</button
+            ><button type="button" aria-pressed="false">أدوات التطوير</button>
+          </div>
+          <div class="gloss-grid" id="glossGrid"></div>
+          <p class="empty-note" id="glossEmpty">لا توجد نتائج مطابقة — جرّب كلمة أخرى.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p class="big">جاهز تبني أول بطاقة إلك؟</p>
+        <p>اكتب اسمك وهوايتك، اختار لون من المختبر، وجرّب تضيف زر يغيّر لون البطاقة.</p>
+        <p>مشروع تدريبي فردي · غسان</p>
+        <div class="foot-links">
+          <a href="#lab">مختبر CSS</a>
+          <a href="#roadmap">خارطة الطريق</a>
+          <a href="#quiz">التحدي</a>
+          <a href="#top">العودة للأعلى</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <div
+      class="modal-back"
+      id="modalBack"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modal">
+        <h3 id="modalTitle">متأكد أنك تريد المتابعة؟</h3>
+        <p>
+          هذه نافذة منبثقة حقيقية: تعتم ما خلفها، وتوقفك عند قرار واحد واضح. تُستخدم للحذف والتأكيدات
+          المهمة.
+        </p>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap">
+          <button class="btn primary" type="button" id="modalYes">نعم، تابع</button>
+          <button class="btn" type="button" id="modalNo">إلغاء</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
